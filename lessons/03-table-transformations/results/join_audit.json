@@ -1,0 +1,9 @@
+{
+  "scenario": "Учебная неполная копия справочника без первой строки",
+  "left_rows": 6830,
+  "right_rows": 469,
+  "left_join_rows": 6830,
+  "inner_join_rows": 6805,
+  "unmatched_rows": 25,
+  "expected_relationship": "many_to_one"
+}
